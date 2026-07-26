@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (too large for git)
+model/**/*.pth
+model/**/*.pkl
+model/**/*.json
+
+# Output files
+output/**/*.csv
+output/**/*.txt
+
+# Temporary files
+*.tmp
+*.log
